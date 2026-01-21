@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Kuaimare Carrasquero</title>
+    
+    <link href="./assets/css/styles.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* Estilos base que Tailwind v4 no resetea por defecto en modo standalone a veces, 
+           o preferencias especificas de impresión */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+            background-color: #f8fafc;
+        }
+        
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .bg-grid-pattern {
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        @media print {
+            @page { margin: 0; size: auto; }
+            body { background-color: white; }
+            .bg-grid-pattern { background-image: none; }
+            .no-print { display: none !important; }
+            .print-padding { padding: 2rem !important; }
+            .print-shadow-none { box-shadow: none !important; border: none !important; }
+            .print-break-inside-avoid { break-inside: avoid; }
+            .print-text-black { color: black !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen bg-grid-pattern">
+
+    <!-- <div class="fixed bottom-8 right-8 z-50 no-print">
+        <button onclick="window.print()" class="group bg-slate-900 hover:bg-blue-600 text-white p-4 rounded-full shadow-2xl transition-all duration-300 flex items-center gap-2 font-medium cursor-pointer border border-slate-700">
+            <i data-lucide="printer" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+            <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap">Imprimir / PDF</span>
+        </button>
+    </div> -->
+
+    <div class="max-w-5xl mx-auto my-0 md:my-10 bg-white/95 backdrop-blur-sm shadow-2xl min-h-screen md:rounded-2xl overflow-hidden print-shadow-none print:max-w-full print:my-0 print:rounded-none border border-slate-200/60">
+        
+        <header class="bg-slate-900 text-white relative overflow-hidden print-padding group">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl transform translate-x-1/3 -translate-y-1/3 pointer-events-none transition-transform duration-700 group-hover:scale-110"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-indigo-600/10 rounded-full blur-3xl transform -translate-x-1/3 translate-y-1/3 pointer-events-none"></div>
+            
+            <div class="p-8 md:p-14 relative z-10">
+                <div class="flex flex-col md:flex-row items-center md:items-start gap-10">
+                    
+                    <div class="flex-shrink-0 relative group/photo">
+                        <div class="absolute inset-0 bg-blue-500 rounded-full blur opacity-20 animate-pulse"></div>
+                        <div class="w-36 h-36 md:w-44 md:h-44 rounded-full border-4 border-slate-800 shadow-2xl overflow-hidden bg-slate-800 relative z-10 ring-1 ring-slate-700">
+                            <img 
+                                src="https://avatars.githubusercontent.com/u/9905333?v=4" 
+                                alt="Kuaimare Carrasquero" 
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="flex-grow text-center md:text-left space-y-5">
+                        <div>
+                            <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-2 text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-slate-400 print-text-black">Kuai mare Carrasquero</h1>
+                            <p class="text-xl md:text-2xl text-blue-400 font-medium font-mono">Senior Software Engineer & Cloud Specialist</p>
+                        </div>
+                        
+                        <p class="text-slate-300 max-w-2xl text-base leading-relaxed mx-auto md:mx-0 font-light">
+                            Ingeniero Informático con <span class="text-white font-medium">+10 años de experiencia</span>. Especialista en modernización de infraestructura (IaC), desarrollo de sistemas ERP complejos y arquitecturas escalables. Experiencia docente universitaria y fuerte enfoque en automatización DevOps.
+                        </p>
+
+                        <div class="flex flex-wrap justify-center md:justify-start gap-4 text-sm font-mono text-slate-300 pt-2">
+                            <a href="mailto:orionkmc@gmail.com" class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800/50 hover:bg-blue-600/20 hover:text-white transition-all border border-slate-700 hover:border-blue-500/50">
+                                <i data-lucide="mail" class="w-4 h-4 text-blue-400"></i> orionkmc@gmail.com
+                            </a>
+                            <a href="tel:+573045435800" class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800/50 hover:bg-blue-600/20 hover:text-white transition-all border border-slate-700 hover:border-blue-500/50">
+                                <i data-lucide="phone" class="w-4 h-4 text-blue-400"></i> +57 304 543-5800
+                            </a>
+                            <a href="https://github.com/orionkmc" target="_blank" rel="noreferrer" class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800/50 hover:bg-blue-600/20 hover:text-white transition-all border border-slate-700 hover:border-blue-500/50">
+                                <i data-lucide="github" class="w-4 h-4 text-blue-400"></i> github.com/orionkmc
+                            </a>
+                        </div>
+                        
+                        <div class="flex flex-wrap justify-center md:justify-start gap-6 text-sm mt-2 border-t border-slate-800 pt-4">
+                            <div class="flex items-center gap-2 text-slate-400">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-blue-400"></i> Bogotá, Colombia
+                            </div>
+                            <div class="flex items-center gap-2 text-emerald-400 font-medium bg-emerald-500/10 px-3 py-0.5 rounded-full border border-emerald-500/20">
+                                <i data-lucide="plane" class="w-3 h-3"></i> Pasaporte vigente / Disp. Viajar
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 p-8 md:p-14 print-padding">
+            
+            <div class="lg:col-span-4 space-y-10">
+                
+                <section>
+                    <h3 class="text-sm font-bold uppercase tracking-widest text-slate-500 mb-6 flex items-center gap-2">
+                        <span class="w-8 h-1 bg-blue-500 rounded-full"></span> Stack Tecnológico
+                    </h3>
+                    
+                    <div class="space-y-8">
+                        <div class="group">
+                            <h4 class="font-bold text-slate-800 mb-3 flex items-center gap-2 text-sm group-hover:text-blue-600 transition-colors">
+                                <i data-lucide="cloud" class="w-4 h-4"></i> Cloud & DevOps
+                            </h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-md text-xs font-medium border border-blue-100 font-mono">AWS</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">Terraform</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">Ansible</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">Docker</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">CI/CD</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">Linux</span>
+                            </div>
+                        </div>
+
+                        <div class="group">
+                            <h4 class="font-bold text-slate-800 mb-3 flex items-center gap-2 text-sm group-hover:text-blue-600 transition-colors">
+                                <i data-lucide="server" class="w-4 h-4"></i> Backend & ERP
+                            </h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-emerald-50 text-emerald-700 px-3 py-1 rounded-md text-xs font-medium border border-emerald-100 font-mono">Python</span>
+                                <span class="bg-emerald-50 text-emerald-700 px-3 py-1 rounded-md text-xs font-medium border border-emerald-100 font-mono">Django/DRF</span>
+                                <span class="bg-purple-50 text-purple-700 px-3 py-1 rounded-md text-xs font-medium border border-purple-100 font-mono">Odoo</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">FastAPI</span>
+                            </div>
+                        </div>
+
+                        <div class="group">
+                            <h4 class="font-bold text-slate-800 mb-3 flex items-center gap-2 text-sm group-hover:text-blue-600 transition-colors">
+                                <i data-lucide="database" class="w-4 h-4"></i> Data & APIs
+                            </h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">PostgreSQL</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">MySQL</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">Redis</span>
+                                <span class="bg-indigo-50 text-indigo-700 px-3 py-1 rounded-md text-xs font-medium border border-indigo-100 font-mono">AI Integration</span>
+                            </div>
+                        </div>
+
+                        <div class="group">
+                            <h4 class="font-bold text-slate-800 mb-3 flex items-center gap-2 text-sm group-hover:text-blue-600 transition-colors">
+                                <i data-lucide="layout" class="w-4 h-4"></i> Frontend Moderno
+                            </h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-cyan-50 text-cyan-700 px-3 py-1 rounded-md text-xs font-medium border border-cyan-100 font-mono">Vue 3 + Pinia</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">Astro</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">React.js</span>
+                                <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-md text-xs font-medium border border-slate-200 font-mono">Next.js</span>
+                                <span class="bg-cyan-50 text-cyan-700 px-3 py-1 rounded-md text-xs font-medium border border-cyan-100 font-mono">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <hr class="border-slate-100">
+
+                <section>
+                    <h3 class="text-sm font-bold uppercase tracking-widest text-slate-500 mb-6 flex items-center gap-2">
+                        <span class="w-8 h-1 bg-blue-500 rounded-full"></span> Educación
+                    </h3>
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-white p-2 rounded border border-slate-200 shadow-sm text-blue-600">
+                                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-sm">Ingeniería en Informática</h4>
+                                <p class="text-xs text-slate-600 mt-1 font-medium">Universidad Politécnica Territorial (UPTM)</p>
+                                <p class="text-[10px] uppercase tracking-wider text-slate-400 mt-1">Mérida, Venezuela</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h3 class="text-sm font-bold uppercase tracking-widest text-slate-500 mb-6 flex items-center gap-2">
+                        <span class="w-8 h-1 bg-blue-500 rounded-full"></span> Idiomas
+                    </h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="bg-slate-50 p-3 rounded border border-slate-100 text-center">
+                            <span class="block text-slate-800 font-bold text-sm">Español</span>
+                            <span class="text-xs text-blue-500 font-bold uppercase tracking-wide">Nativo</span>
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded border border-slate-100 text-center">
+                            <span class="block text-slate-800 font-bold text-sm">Inglés</span>
+                            <span class="text-xs text-slate-400 uppercase tracking-wide">Técnico</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="print-break-inside-avoid">
+                    <h3 class="text-sm font-bold uppercase tracking-widest text-slate-500 mb-6 flex items-center gap-2">
+                        <span class="w-8 h-1 bg-blue-500 rounded-full"></span> Github
+                    </h3>
+                    <div class="relative group cursor-zoom-in" onclick="openModal(this.querySelector('img').src)">
+                        <img class="rounded-xl shadow-lg border border-slate-200 transition-opacity hover:opacity-90 w-full" src="./assets/image/github.webp" alt="Github Stats" onerror="this.style.display='none'">
+                        <div class="absolute bottom-2 right-2 bg-black/60 p-1 rounded text-white opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+                            <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <div class="lg:col-span-8 space-y-10">
+                <section>
+                    <h3 class="text-sm font-bold uppercase tracking-widest text-slate-500 border-b border-slate-200 pb-4 mb-8 flex items-center gap-2">
+                        <i data-lucide="briefcase" class="w-5 h-5 text-slate-800"></i> Experiencia Profesional
+                    </h3>
+
+                    <div class="relative pl-8 sm:pl-10 group">
+                        <div class="absolute left-[3px] sm:left-[11px] top-0 bottom-0 w-[2px] bg-slate-200 group-last:bottom-auto group-last:h-4"></div>
+                        <div class="absolute left-[-4px] sm:left-[4px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-white shadow-md ring-1 ring-blue-100"></div>
+                        
+                        <div class="mb-2">
+                            <h4 class="text-xl font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Senior Software Engineer & DevOps Consultant</h4>
+                            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center text-sm mt-1 gap-1">
+                                <span class="font-semibold text-slate-700 bg-slate-100 px-2 py-0.5 rounded w-fit">Consultor Independiente / Proyectos Varios</span>
+                                <span class="text-blue-600 font-mono font-medium">2024 - Presente</span>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 mb-5 text-sm leading-relaxed border-l-4 border-blue-100 pl-3 italic">
+                          Liderazgo técnico en proyectos de modernización de infraestructura y desarrollo ERP.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex gap-3 text-sm text-slate-600">
+                                <div class="min-w-[6px] h-[6px] rounded-full bg-blue-400 mt-1.5"></div>
+                                <span>
+                                    <strong class="text-slate-900 block mb-1">Odoo ERP Implementation</strong> 
+                                    Implementación de Odoo en <strong class="text-slate-800 font-medium">+15 empresas en República Dominicana</strong>. Desarrollo de módulos críticos como <strong class="text-slate-800 font-medium">Facturación Electrónica</strong> y personalizaciones profundas al módulo de localización fiscal (DGII) con integración contable automatizada.
+                                </span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-slate-600">
+                                <div class="min-w-[6px] h-[6px] rounded-full bg-blue-400 mt-1.5"></div>
+                                <span>
+                                    <strong class="text-slate-900 block mb-1">DevOps & Infraestructura (IaC)</strong> 
+                                    Migración completa de infraestructura <strong class="text-slate-800 bg-slate-100 px-1 rounded">AWS</strong> definida como código usando <strong class="text-slate-800 bg-slate-100 px-1 rounded">Terraform</strong>. Implementación de automatización de servidores con <strong class="text-slate-800 bg-slate-100 px-1 rounded">Ansible</strong>, optimización de flujos Git (DevTools) y orquestación de despliegues con <strong class="text-slate-800 bg-slate-100 px-1 rounded">Docker</strong>.
+                                </span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-slate-600">
+                                <div class="min-w-[6px] h-[6px] rounded-full bg-blue-400 mt-1.5"></div>
+                                <span>
+                                    <strong class="text-slate-900 block mb-1">AI-Enhanced Development</strong> 
+                                    Integración de modelos de Inteligencia Artificial en flujos de programación para la generación y optimización acelerada de código web.
+                                </span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-slate-600">
+                                <div class="min-w-[6px] h-[6px] rounded-full bg-blue-400 mt-1.5"></div>
+                                <span>
+                                    <strong class="text-slate-900">NCBS Plataforma Educativa (Django/DRF + Vue 3):</strong> Desarrollo fullstack de sistema escolar (Gestión académica, App de padres, Cobranzas).
+                                </span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-slate-600">
+                                <div class="min-w-[6px] h-[6px] rounded-full bg-blue-400 mt-1.5"></div>
+                                <span>
+                                    <strong class="text-slate-900">Apps para Contadores (Django + Vue 3):</strong> Desarrollo de ecosistema de herramientas contables de alto rendimiento.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="relative pl-8 sm:pl-10 mt-12 group">
+                        <div class="absolute left-[3px] sm:left-[11px] top-0 bottom-0 w-[2px] bg-slate-200 group-last:bottom-auto"></div>
+                        <div class="absolute left-[-4px] sm:left-[4px] top-1.5 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm"></div>
+                        
+                        <div class="mb-2">
+                            <h4 class="text-lg font-bold text-slate-800">Senior Web Developer</h4>
+                            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center text-sm mt-1 gap-1">
+                                <span class="font-semibold text-slate-700 bg-slate-100 px-2 py-0.5 rounded w-fit">EmailMeter / Lyra / Proyectos Varios</span>
+                                <span class="text-slate-400 font-mono text-xs">2020 - 2023</span>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 mb-5 text-sm leading-relaxed border-l-4 border-blue-100 pl-3 italic">
+                          Enfoque en modernización de Frontend y Dashboards analíticos
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex gap-3 text-sm text-slate-600">
+                                <div class="min-w-[6px] h-[6px] rounded-full bg-slate-300 mt-1.5"></div>
+                                <span>
+                                    <strong class="text-slate-900">EmailMeter (Vue.js + Pinia):</strong> Desarrollo de dashboard analítico de alto rendimiento. Implementación de visualización de datos complejos y gestión de estado global optimizada.
+                                </span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-slate-600">
+                                <div class="min-w-[6px] h-[6px] rounded-full bg-slate-300 mt-1.5"></div>
+                                <span>
+                                    <strong class="text-slate-900">Lyra E-commerce (React):</strong> Personalización avanzada de Marketplace (Sharetribe), implementando filtros de búsqueda customizados y pasarelas de pago no nativas.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="relative pl-8 sm:pl-10 mt-12 group">
+                        <div class="absolute left-[3px] sm:left-[11px] top-0 bottom-0 w-[2px] bg-slate-200"></div>
+                        <div class="absolute left-[-4px] sm:left-[4px] top-1.5 w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm"></div>
+                        
+                        <div class="mb-2">
+                            <h4 class="text-lg font-bold text-slate-800">Backend Python Developer</h4>
+                            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center text-sm mt-1 gap-1">
+                                <span class="font-semibold text-slate-700 bg-slate-100 px-2 py-0.5 rounded w-fit">Cinema Devoto / CEVAM / Proyectos Varios</span>
+                                <span class="text-slate-400 font-mono text-xs">2016 - 2020</span>
+                            </div>
+                        </div>
+                        <div class="space-y-4 mt-4">
+                            <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                                <h5 class="font-bold text-slate-800 text-sm flex items-center gap-2">
+                                    <i data-lucide="ticket" class="w-3 h-3 text-slate-400"></i> Cinema Devoto
+                                </h5>
+                                <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                                    Desarrollo integral de plataforma de ticketing. Integración con APIs externas (Sistema Vista) para sincronización de butacas en tiempo real y facturación fiscal electrónica. Implementación de CMS a medida para gestión de carteleras.
+                                </p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-lg border border-slate-100">
+                                <h5 class="font-bold text-slate-800 text-sm flex items-center gap-2">
+                                    <i data-lucide="book-open" class="w-3 h-3 text-slate-400"></i> CEVAM
+                                </h5>
+                                <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                                    Arquitectura de sistema de gestión académica completo: Inscripciones, Control de Notas, Pagos y Planificación de Horarios.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-8 sm:pl-10 mt-12">
+                        <div class="absolute left-[3px] sm:left-[11px] top-0 h-full w-[2px] bg-gradient-to-b from-slate-200 to-transparent"></div>
+                        <div class="absolute left-[-4px] sm:left-[4px] top-1.5 w-4 h-4 rounded-full bg-slate-200 border-4 border-white shadow-sm"></div>
+                        
+                        <div class="mb-2">
+                            <h4 class="text-lg font-bold text-slate-700">Web Developer & Preparador Universitario</h4>
+                            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center text-sm mt-1 gap-1">
+                                <span class="font-semibold text-slate-700 bg-slate-100 px-2 py-0.5 rounded w-fit">Inicios Profesionales / Universidad</span>
+                                <span class="text-slate-400 font-mono text-xs">2014 - 2016</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                            <strong class="text-slate-700 block mb-1">Preparador Académico (2015):</strong> Mentoría y apoyo docente en materias de programación universitaria.
+                        </p>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            <strong class="text-slate-700 block mb-1">Desarrollo Web:</strong> Creación de <strong class="text-slate-700">+20 proyectos</strong> variados en diferentes stack (php, codeigniter, wordpress, estaticos, javascript, etc), escalando desde sitios corporativos estáticos hasta <strong class="text-slate-700">sistemas de gestión complejos para aseguradoras de autos</strong>. Uso intensivo de WordPress, tecnologías web estándar y administración básica de servidores Linux.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <footer class="bg-white border-t border-slate-100 p-8 text-center text-slate-400 text-xs font-mono no-print">
+            <p class="flex items-center justify-center gap-2">
+                © <span id="year"></span> Kuai mare Carrasquero. 
+            </p>
+        </footer>
+
+    </div>
+
+    <div id="imageModal" class="fixed inset-0 z-[100] bg-black/90 hidden flex items-center justify-center backdrop-blur-sm transition-opacity duration-300 opacity-0 no-print" onclick="window.closeModal()">
+        <button class="absolute top-6 right-6 text-white/70 hover:text-white transition-colors p-2 hover:bg-white/10 rounded-full">
+            <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+        <img id="modalImage" src="" alt="Full View" class="max-h-[90vh] max-w-[90vw] object-contain rounded-lg shadow-2xl scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
+    </div>
+
+    <script src="./assets/js/bundle.js"></script>
+</body>
+</html>

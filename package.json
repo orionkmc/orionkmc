@@ -1,0 +1,26 @@
+{
+  "name": "cv",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:css\" \"npm run dev:js\"",
+    "build": "concurrently \"npm run build:css\" \"npm run build:js\"",
+    "dev:css": "tailwindcss -i ./src/css/input.css -o ./assets/css/styles.css --watch",
+    "build:css": "tailwindcss -i ./src/css/input.css -o ./assets/css/styles.css --minify",
+    "dev:js": "esbuild src/js/app.js --outfile=assets/js/bundle.js --bundle --sourcemap --watch",
+    "build:js": "esbuild src/js/app.js --outfile=assets/js/bundle.js --bundle --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "concurrently": "^9.2.1",
+    "esbuild": "^0.27.2",
+    "tailwindcss": "^4.0.0"
+  },
+  "dependencies": {
+    "lucide": "^0.562.0"
+  }
+}
